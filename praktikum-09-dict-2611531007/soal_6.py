@@ -1,9 +1,11 @@
 schedule = {
+    
     "Monday": ["Algorithms", "Calculus"],
     "Tuesday": ["English"],
     "Wednesday": ["Algorithms", "Physics", "Discrete Math"],
     "Thursday": ["Physics", "Calculus"],
     "Friday": ["Discrete Math"],
+
 }
 
 busiestday = ""
@@ -16,11 +18,11 @@ for day, courses in schedule.items():
 
 print(f"Busiest day: {busiestday} ({maxcourses} courses)")
 
-target = input("Masukkan nama mata kuliah: ")
+course = input("Masukkan nama mata kuliah: ")
 daycount = 0
 
 for courses in schedule.values():
-    if target in courses:
+    if course in courses:
         daycount += 1
 
-print(f"{target}: {daycount} days")
+print(f"{course}: {daycount} days") 
